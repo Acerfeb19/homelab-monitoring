@@ -1,0 +1,7 @@
+[Unit]
+Description=Check the ARK game server query port
+
+[Service]
+Type=oneshot
+User=antonio
+ExecStart=/usr/bin/python3 /usr/local/bin/ark-check.py

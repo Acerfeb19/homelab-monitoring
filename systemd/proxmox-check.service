@@ -1,0 +1,7 @@
+[Unit]
+Description=Check the Proxmox web interface
+
+[Service]
+Type=oneshot
+User=antonio
+ExecStart=/usr/bin/curl --insecure --fail --silent --show-error --max-time 5 --output /dev/null --write-out "Proxmox web UI: HTTP %%{http_code}\\n" https://192.0.2.200:8006/
